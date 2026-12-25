@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vivekananda College - Log In / Sign Up</title>
+    <title>Login and registration mockup | College Website Demo by Arpan Dowari</title>
+    <meta name="description" content="Unofficial college website design prototype by Arpan Dowari: Login and registration mockup. Not a college service.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://arpandowari.github.io/Vivekananda_College/login.html">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
     <style>
@@ -128,6 +131,10 @@
     </style>
 </head>
 <body>
+  <aside aria-label="Unofficial portfolio demonstration" style="box-sizing:border-box;background:#eff6ff;color:#172554;border-bottom:1px solid #bfdbfe;padding:12px 16px;text-align:center;font:15px/1.5 system-ui,Arial,sans-serif;position:relative;z-index:10;">
+    <strong>UNOFFICIAL DEMO – College website design by Arpan Dowari.</strong> This is a portfolio prototype, not a college service. Do not enter personal information or rely on sample notices, forms or admissions information.
+    <a href="project.html" style="color:#174ea6;text-decoration:underline;">Project overview</a> · <a href="https://vivekanandacollegekolkata.ac.in/" style="color:#174ea6;text-decoration:underline;">Official college website</a>
+  </aside>
     <div class="container d-flex align-items-center vh-100">
         <div class="main-card">
             <div class="button-box">
@@ -136,7 +143,8 @@
             </div>
 
             <div class="form-container">
-                <form id="loginForm" class="form active-login">
+                <div id="loginForm" class="form active-login" role="group" aria-label="Disabled demo form">
+      <fieldset disabled style="border:0;padding:0;margin:0;min-width:0;">
                     <h4 class="fw-bold">Log In</h4>
                     <input type="text" id="phone1" class="log-input" placeholder="Mobile Number" required>
                     <input type="password" id="password1" class="log-input" placeholder="Password" required>
@@ -150,9 +158,11 @@
                         <a href="#"><i class="fa fa-google icon"></i></a>
                         <a href="#"><i class="fa fa-facebook-square icon"></i></a>
                     </div>
-                </form>
+                </fieldset>
+    </div>
 
-                <form id="registerForm" class="form">
+                <div id="registerForm" class="form" role="group" aria-label="Disabled demo form">
+      <fieldset disabled style="border:0;padding:0;margin:0;min-width:0;">
                     <h4 class="fw-bold">Sign Up</h4>
                     <input type="text" id="uname" class="log-input" placeholder="Enter Name" required>
                     <input type="text" id="phone" class="log-input" placeholder="Mobile Number" required>
@@ -165,7 +175,8 @@
                         <a href="#"><i class="fa fa-google icon"></i></a>
                         <a href="#"><i class="fa fa-facebook-square icon"></i></a>
                     </div>
-                </form>
+                </fieldset>
+    </div>
             </div>
         </div>
     </div>
